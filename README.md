@@ -36,8 +36,6 @@ The repo is open source, so everyone is welcome! Let's grow our Tech Army commun
 
 [💜 Suggest a BTS saying](https://github.com/vidella/bt21-vscode-pets/issues/new/choose)
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the 2-minute way to add one.
-
 ## Build
 
 ```
