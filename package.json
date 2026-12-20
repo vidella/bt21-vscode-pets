@@ -2,7 +2,7 @@
   "name": "bt21-pets",
   "displayName": "BT21 Pets - BTS Coding Pets",
   "description": "All seven BT21 coding pets walk together in your VS Code sidebar: Koya, Cooky, RJ, Shooky, Mang, Chimmy and Tata. Sky follows your clock, plus a Korean quiz.",
-  "version": "0.0.3",
+  "version": "0.0.2",
   "icon": "icon.png",
   "engines": {
     "vscode": "^1.75.0"
