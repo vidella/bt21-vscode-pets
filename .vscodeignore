@@ -1,0 +1,10 @@
+src/**
+scripts/**
+tsconfig.json
+.gitignore
+*.vsix
+node_modules/**
+.DS_Store
+dist/**
+.github/**
+CONTRIBUTING.md

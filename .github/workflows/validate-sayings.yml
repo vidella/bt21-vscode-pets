@@ -1,0 +1,12 @@
+name: Validate sayings
+on:
+  pull_request:
+    paths: ['sayings.json', 'scripts/validate-sayings.js']
+  push:
+    paths: ['sayings.json']
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/validate-sayings.js

@@ -1,0 +1,38 @@
+name: "💜 Suggest a BTS saying"
+description: Got a favourite BTS quote you'd love your pet to say?
+title: "[Saying] "
+labels: ["saying", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping grow our Tech Army community! 💜
+        You can also open a pull request that adds it to `sayings.json`. See CONTRIBUTING.md.
+  - type: dropdown
+    id: member
+    attributes:
+      label: Who said it?
+      options: [RM, Jin, Suga, J-Hope, Jimin, V, Jungkook, "BTS (the whole group)"]
+    validations:
+      required: true
+  - type: input
+    id: saying
+    attributes:
+      label: The saying
+      description: Short and sweet (80 characters max).
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where did they say it?
+      description: Interview, speech, Weverse post, concert ment, ... a link helps.
+    validations:
+      required: true
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Quick check
+      options:
+        - label: It's a real quote, not a full lyric, and I'm happy for it to be used in this open-source project.
+          required: true
