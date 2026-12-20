@@ -15,7 +15,7 @@ Thanks for helping grow our Tech Army community! Everyone is welcome, including 
 
 3. Click **Propose changes** and open the pull request. That's it!
 
-Prefer not to touch code? [Open an issue](https://github.com/vidella/bt21-pets/issues/new?template=suggest-saying.yml) with the saying and the member who said it, and we'll add it.
+Prefer not to touch code? [Open an issue](https://github.com/vidella/bt21-vscode-pets/issues/new/choose) with the saying and the member who said it, and I'll add it.
 
 ### Ground rules
 - Real quotes only, with a source (interview, speech, Weverse, concert ment).

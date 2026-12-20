@@ -34,7 +34,7 @@ Pls pls contribute! Open an issue or submit a PR with the saying and the member 
 
 The repo is open source, so everyone is welcome! Let's grow our Tech Army community together. 💜
 
-[💜 Suggest a BTS saying](https://github.com/vidella/bt21-pets/issues/new?template=suggest-saying.yml)
+[💜 Suggest a BTS saying](https://github.com/vidella/bt21-vscode-pets/issues/new/choose)
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the 2-minute way to add one.
 
