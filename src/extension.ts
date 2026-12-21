@@ -44,7 +44,11 @@ const CHARACTERS: Record<string, Character> = {
             "effort makes you",
             "cooky is watching",
             "living without passion is like being dead",
-            "you got this"
+            "you got this",
+            "i like country side",
+            "ding dong",
+            "trusfrated",
+            "international playboy"
         ],
         "files": {
             "idle": "cooky-idle.png",
@@ -74,7 +78,10 @@ const CHARACTERS: Record<string, Character> = {
             "one bug at a time",
             "drink some water",
             "you got this",
-            "borahae! 💜"
+            "borahae! 💜",
+            "dont gas",
+            "world wide handsome",
+            "kim seokjin!"
         ]
     },
     "shooky": {
@@ -94,7 +101,15 @@ const CHARACTERS: Record<string, Character> = {
             "small steps still count",
             "stretch your shoulders",
             "you got this",
-            "borahae! 💜"
+            "borahae! 💜",
+            "eat, sleep, work",
+            "im a bad boy",
+            "you know BTS?",
+            "kaepjjang",
+            "swag",
+            "jhoooope",
+            "infires man!",
+            "min suga genius"
         ]
     },
     "mang": {
@@ -114,7 +129,13 @@ const CHARACTERS: Record<string, Character> = {
             "take it easy, it will compile",
             "rest your eyes a bit",
             "you got this",
-            "borahae! 💜"
+            "borahae! 💜",
+            "dirty water",
+            "im your hope, you are my hope",
+            "i hate snakeu",
+            "oh my god my heart",
+            "sorry. we are on an important business",
+            "i like kimchi fried rice.. and sprite"
         ]
     },
     "chimmy": {
@@ -134,7 +155,12 @@ const CHARACTERS: Record<string, Character> = {
             "you are doing great",
             "time for a little snack?",
             "you got this",
-            "borahae! 💜"
+            "borahae! 💜",
+            "excuse me",
+            "lachimolala",
+            "sexy, cute, lovely",
+            "im so lovely, you so lovely",
+            "dont worry, im not afraid"
         ]
     },
     "tata": {
@@ -154,7 +180,12 @@ const CHARACTERS: Record<string, Character> = {
             "breathe, then debug",
             "save early, save often",
             "you got this",
-            "borahae! 💜"
+            "borahae! 💜",
+            "niagara popo",
+            "turn up",
+            "jiminie pabo",
+            "panda express",
+            "lets sleep"
         ]
     }
 };
