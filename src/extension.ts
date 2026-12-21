@@ -31,7 +31,8 @@ const CHARACTERS: Record<string, Character> = {
             "we're livin' and dyin' at the same time",
             "we are the children of the moon",
             "the world strips me bare",
-            "borahae! 💜"
+            "borahae! 💜",
+            "love is a window. but i saw a door on fire"
         ]
     },
     "cooky": {
