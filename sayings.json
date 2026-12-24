@@ -4,13 +4,195 @@
     {
       "text": "Speak yourself.",
       "source": "RM, UN General Assembly speech, 2018"
+    },
+    {
+      "text": "The fans don't hurt me. I hurt myself.",
+      "source": "RM, BTS interview, question about fans hurting members"
+    },
+    {
+      "text": "Porrrnesian Parrrapio!",
+      "source": "RM, BTS Bon Voyage Season 2, Episode 7"
+    },
+    {
+      "text": "Jimin, you got no jams.",
+      "source": "BTS Bangtan Bomb, Let's Speak English"
+    },
+    {
+      "text": "Strong power, thank you.",
+      "source": "RM, BTS interview"
+    },
+    {
+      "text": "Muggles!",
+      "source": "RM, BTS 10th Anniversary FESTA, 2023"
     }
   ],
-  "Jin": [],
-  "Suga": [],
-  "J-Hope": [],
-  "Jimin": [],
-  "V": [],
-  "Jungkook": [],
+  "Jin": [
+    {
+      "text": "Hey, stob it!",
+      "source": "BTS Live: Eat Jin + Chimchim + Kook, 2016"
+    },
+    {
+      "text": "I'm Worldwide handsome you know!",
+      "source": "Jin, The Graham Norton Show, October 2018"
+    },
+    {
+      "text": "Do you know BTS?",
+      "source": "Jin, recurring BTS interview catchphrase"
+    },
+    {
+      "text": "You're a joker guy!",
+      "source": "BTS Carpool Karaoke, 2020"
+    },
+    {
+      "text": "I don't have think.",
+      "source": "Jin, BTS interview and variety content"
+    },
+    {
+      "text": "I love your sexy brain.",
+      "source": "Jin, complimenting RM, 2018"
+    },
+    {
+      "text": "Excuse me, friend.",
+      "source": "Jin, Run BTS variety content"
+    },
+    {
+      "text": "I am pig, oink oink!",
+      "source": "Jin, BTS variety content"
+    }
+  ],
+  "Suga": [
+    {
+      "text": "Jjang jjang man bboong bboong!",
+      "source": "SUGA, Naver Starcast freestyle, 2015"
+    },
+    {
+      "text": "I want to be reincarnated as a stone.",
+      "source": "SUGA, Japanese Star! interview, February 2016"
+    },
+    {
+      "text": "It's so hot, ARMY, because of you.",
+      "source": "SUGA, BTS concert interaction"
+    },
+    {
+      "text": "I like puppy.",
+      "source": "SUGA, BTS variety content"
+    },
+    {
+      "text": "Is ramen funny?",
+      "source": "SUGA, BTS variety content"
+    }
+  ],
+  "J-Hope": [
+    {
+      "text": "Only English speakeu!",
+      "source": "J-Hope, BTS English-speaking challenge"
+    },
+    {
+      "text": "Important businessu!",
+      "source": "J-Hope, BTS interview / variety content"
+    },
+    {
+      "text": "Berry, berry, strawberry!",
+      "source": "J-Hope, BTS variety content"
+    },
+    {
+      "text": "Rap Monster English very hard!",
+      "source": "J-Hope, BTS English-speaking variety content"
+    },
+    {
+      "text": "Don't touch my faceu!",
+      "source": "J-Hope, BTS variety content"
+    },
+    {
+      "text": "Jimin is very no fun!",
+      "source": "J-Hope, BTS variety content"
+    },
+    {
+      "text": "Calm down, calm down my daughter!",
+      "source": "J-Hope, BTS variety content"
+    }
+  ],
+  "Jimin": [
+    {
+      "text": "You nice, keep going!",
+      "source": "Jimin, BuzzFeed Puppy Interview, 2018"
+    },
+    {
+      "text": "Tony Montana!",
+      "source": "Jimin with SUGA, BTS 3rd Muster ARMY.ZIP+, 2016"
+    },
+    {
+      "text": "I'm shy!",
+      "source": "Jimin, The Tonight Show Starring Jimmy Fallon, Dance Your Feelings Game, October 2020"
+    },
+    {
+      "text": "Oh hey, you pretty! Yeah, come on!",
+      "source": "Jimin, BTS American Hustle Life, Episode 2 behind-the-scenes footage"
+    },
+    {
+      "text": "Good morning, good afternoon, good night!",
+      "source": "Jimin, original greeting clip"
+    }
+  ],
+  "V": [
+    {
+      "text": "Shit down!",
+      "source": "V, BTS variety content (Sit down mispronunciation)"
+    },
+    {
+      "text": "Sorry ARMY, sorry BTS... holy shit! Damn!",
+      "source": "V, Permission to Dance On Stage LA, November 27, 2021"
+    },
+    {
+      "text": "I am a good boy!",
+      "source": "V, BTS variety content"
+    },
+    {
+      "text": "I'm God!",
+      "source": "V, BTS variety content"
+    },
+    {
+      "text": "I'm nervous!",
+      "source": "V, BTS variety content"
+    },
+    {
+      "text": "We have a strictly business relationship.",
+      "source": "V, BTS variety content"
+    }
+  ],
+  "Jungkook": [
+    {
+      "text": "Bono Bono Ya!",
+      "source": "Run BTS!, episodes 66-67, comic-book café"
+    },
+    {
+      "text": "Night apple is poison apple.",
+      "source": "Jungkook V LIVE, June 2019"
+    },
+    {
+      "text": "Flower, flower, fla... flower!",
+      "source": "BTS Bon Voyage Season 4, New Zealand"
+    },
+    {
+      "text": "I know her face, but I don't know her name.",
+      "source": "BTS Access Hollywood interview, 2017"
+    },
+    {
+      "text": "I know movie, but I don't know movie name.",
+      "source": "BTS Access Hollywood interview, 2017"
+    },
+    {
+      "text": "My favorite animal is Brachiosaurus.",
+      "source": "BTS Ask Anything Chat, September 2020"
+    },
+    {
+      "text": "Party party yeah!",
+      "source": "Jungkook V LIVE, 2020"
+    },
+    {
+    "text": "Jimin-ssi!",
+    "source": "Jungkook, recurring BTS variety and behind-the-scenes clips"
+    }
+  ],
   "BTS": []
 }
